@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison - Sistema de Contratación de Servicios del Hogar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <img src="images/logo_maison.png" alt="Maison Logo">
+            </div>
+            <nav class="nav">
+                <a href="#rubros">Servicios</a>
+                <a href="#como-funciona">Cómo funciona</a>
+                <a href="#profesionales">Profesionales</a>
+                <a href="#testimonios">Testimonios</a>
+            </nav>
+            <div class="header-buttons">
+                <a href="sesion/login.php"><button class="btn btn-outline" >Registrarse</button></a>
+                <a href="sesion/register.php"><button class="btn btn-primary">Ingresar</button></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Conectamos tu hogar con <span class="highlight">profesionales de confianza</span></h1>
+                <p class="hero-description">Maison es una plataforma web diseñada para facilitar la conexión entre personas que necesitan servicios del hogar y trabajadores independientes especializados. Sin intermediarios, con transparencia y confianza.</p>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="card-header">
+                        <div class="avatar-small">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="card-info">
+                            <span class="name">María G.</span>
+                            <span class="role">Limpieza del hogar</span>
+                        </div>
+                        <div class="rating-badge">
+                            <i class="fas fa-star"></i> 4.9
+                        </div>
+                    </div>
+                    <p class="card-text">"Excelente servicio, muy profesional y puntual. Totalmente recomendada."</p>
+                    <div class="card-tags">
+                        <span class="mini-tag">Limpieza</span>
+                        <span class="mini-tag">Orden</span>
+                        <span class="mini-tag">Organización</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="rubros" id="rubros">
+        <div class="container">
+            <h2 class="section-title">Rubros disponibles</h2>
+            <p class="section-subtitle">Encontrá al profesional ideal para cada necesidad de tu hogar</p>
+            <div class="rubros-grid">
+                <div class="rubro-card">
+                    <div class="rubro-icon">
+                        <i class="fas fa-faucet"></i>
+                    </div>
+                    <h3>Plomería</h3>
+                    <p>Reparación de cañerías, grifos, sanitarios y problemas de agua</p>
+                </div>
+                <div class="rubro-card">
+                    <div class="rubro-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Electricidad</h3>
+                    <p>Instalaciones eléctricas, reparaciones y mantenimiento</p>
+                </div>
+                <div class="rubro-card">
+                    <div class="rubro-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3>Pintura</h3>
+                    <p>Pintura interior y exterior, revoques y acabados</p>
+                </div>
+                <div class="rubro-card">
+                    <div class="rubro-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Mantenimiento general</h3>
+                    <p>Arreglos generales, colocación de muebles y reparaciones</p>
+                </div>
+                <div class="rubro-card">
+                    <div class="rubro-icon">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <h3>Limpieza</h3>
+                    <p>Servicio de limpieza profesional para tu hogar</p>
+                </div>
+                <div class="rubro-card">
+                    <div class="rubro-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Jardinería</h3>
+                    <p>Mantenimiento de jardines, poda y diseño de espacios verdes</p>
+                </div>
+                <div class="rubro-card">
+                    <div class="rubro-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Carpintería</h3>
+                    <p>Construcción y reparación de muebles y estructuras de madera</p>
+                </div>
+                <div class="rubro-card">
+                    <div class="rubro-icon">
+                        <i class="fas fa-truck-moving"></i>
+                    </div>
+                    <h3>Mudanzas</h3>
+                    <p>Servicio de mudanza seguro y eficiente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="tag-label">Sobre Maison</span>
+                    <h2>¿Qué es Maison?</h2>
+                    <p>Maison es una plataforma web desarrollada como proyecto técnico para la Escuela Provincial de Educación Técnica N°34 de Posadas, orientada a facilitar la conexión entre usuarios que requieren servicios del hogar y trabajadores independientes que ofrecen esos servicios.</p>
+                    <p>Actualmente, la búsqueda de trabajadores confiables suele depender de recomendaciones informales o intermediarios, generando demoras, falta de transparencia y dificultades en la comunicación. Maison resuelve esta problemática ofreciendo una solución tecnológica que centraliza la información y mejora la experiencia de ambos sectores.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <strong>Dos tipos de usuario</strong>
+                                <span>Clientes que buscan servicios y trabajadores que los ofrecen</span>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-envelope-open-text"></i>
+                            <div>
+                                <strong>Sistema de mensajería</strong>
+                                <span>Comunicación directa entre clientes y trabajadores</span>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-star-half-alt"></i>
+                            <div>
+                                <strong>Calificaciones y reseñas</strong>
+                                <span>Evaluá y conocé la experiencia de otros usuarios</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-card">
+                        <div class="tech-stack">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">PHP</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                        <div class="about-info">
+                            <p><strong>Estudiante:</strong> Arce Leandro David</p>
+                            <p><strong>Docente:</strong> ING. Galeano Luis</p>
+                            <p><strong>Materia:</strong> Proyecto</p>
+                            <p><strong>Curso:</strong> 6° "B"</p>
+                            <p><strong>Ciclo Lectivo:</strong> 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works" id="como-funciona">
+        <div class="container">
+            <h2 class="section-title">¿Cómo funciona?</h2>
+            <p class="section-subtitle">Tres simples pasos para encontrar el profesional que necesitás</p>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3>Registrate</h3>
+                    <p>Creá tu cuenta como cliente o trabajador. Completá tu perfil con la información necesaria.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Publicá tu solicitud</h3>
+                    <p>Describí el servicio que necesitás, incluí imágenes y seleccioná el rubro correspondiente.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Conectá y contratá</h3>
+                    <p>Recibí respuestas de profesionales, comunicate por chat y elegí al que mejor se adapte.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="professionals" id="profesionales">
+        <div class="container">
+            <h2 class="section-title">Profesionales destacados</h2>
+            <p class="section-subtitle">Conocé a algunos de los mejores trabajadores de nuestra plataforma</p>
+            <div class="professionals-grid">
+                <div class="professional-card">
+                    <div class="professional-avatar">
+                        <img  src="images/WhatsApp Image 2026-07-23 at 18.10.27.jpeg" alt="carlos M">
+                    </div>
+                    <h3>Carlos M.</h3>
+                    <p class="professional-service">Plomería</p>
+                    <div class="professional-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>5.0 (89 reseñas)</span>
+                    </div>
+                    <p class="professional-experience">+8 años de experiencia</p>
+                    <p class="professional-desc">Especialista en reparaciones de cañerías y instalaciones sanitarias.</p>
+                </div>
+                <div class="professional-card">
+                    <div class="professional-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Martin P.</h3>
+                    <p class="professional-service">Electricidad</p>
+                    <div class="professional-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>4.8 (64 reseñas)</span>
+                    </div>
+                    <p class="professional-experience">+5 años de experiencia</p>
+                    <p class="professional-desc">Matriculado en instalaciones eléctricas residenciales y comerciales.</p>
+                </div>
+                <div class="professional-card">
+                    <div class="professional-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Augusto E.</h3>
+                    <p class="professional-service">Pintura</p>
+                    <div class="professional-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>4.9 (112 reseñas)</span>
+                    </div>
+                    <p class="professional-experience">+10 años de experiencia</p>
+                    <p class="professional-desc">Pintura interior, exterior y trabajos de revoque general.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonios">
+        <div class="container">
+            <h2 class="section-title">¿Qué dicen nuestros usuarios?</h2>
+            <p class="section-subtitle">Testimonios reales de clientes y trabajadores de la plataforma</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="avatar-small">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <strong>Laura P.</strong>
+                            <span>Cliente</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Necesitaba reparar una filtración urgente y en Maison encontré un plomero en menos de una hora. Muy profesional y el precio fue justo."</p>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="avatar-small">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <strong>Pedro S.</strong>
+                            <span>Trabajador</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Desde que uso Maison mis clientes me encuentran más fácil. La plataforma es simple de usar y el sistema de mensajes facilita mucho la coordinación."</p>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="avatar-small">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <strong>María G.</strong>
+                            <span>Cliente</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Lo que más me gustó es poder ver las reseñas antes de contratar. Me dio mucha confianza saber que otros clientes tuvieron buenas experiencias."</p>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo_maison.png" alt="Maison Logo" class="footer-logo">
+                    <p>Plataforma de conexión entre clientes y trabajadores independientes para servicios del hogar en Posadas.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#rubros">Plomería</a></li>
+                        <li><a href="#rubros">Electricidad</a></li>
+                        <li><a href="#rubros">Pintura</a></li>
+                        <li><a href="#rubros">Mantenimiento</a></li>
+                        <li><a href="#rubros">Limpieza</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Descubrir</h4>
+                    <ul>
+                        
+                        <li><a href="#">Registrarse</a></li>
+                        <li><a href="#">Ser trabajador</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Proyecto</h4>
+                    <ul>
+                        <li><a href="https://epet34.net.ar/">Escuela E.P.E.T.N°34</a></li>
+                        <li><a href="#">Posadas, Misiones</a></li>
+                        <li><a href="#">Ciclo Lectivo 2026</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Maison - Proyecto Técnico Escolar. Escuela Provincial de Educación Técnica N°34.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
